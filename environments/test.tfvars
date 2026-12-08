@@ -25,5 +25,5 @@ spokes = {
 }
 
 tags = {
-  owner = "u06"
+  owner = "u06-lab8"
 }
