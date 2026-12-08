@@ -18,6 +18,7 @@ module "spoke" {
   suffix              = local.suffix
   address_space       = each.value.address_space
   subnets             = each.value.subnets
+  enable_nsg          = each.value.enable_nsg
   hub_vnet_id         = module.hub.vnet_id # output -> input
   hub_vnet_name       = module.hub.vnet_name
   location            = var.location
