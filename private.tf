@@ -3,7 +3,7 @@ data "azurerm_resource_group" "private_blob" {
 }
 
 locals {
-  private_storage_name = "REPLACE_WITH_PRIVATE_STORAGE_NAME"
+  private_storage_name = "stpriv013523d1b7"
   reports_container_id = "${data.azurerm_resource_group.private_blob.id}/providers/Microsoft.Storage/storageAccounts/${local.private_storage_name}/blobServices/default/containers/reports"
 }
 
